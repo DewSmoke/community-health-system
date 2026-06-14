@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(findstr :5000)",
+      "Bash(python -c ' *)",
+      "Bash(timeout 5 python app.py)",
+      "Bash(mysql -u root -p123456 community_health)",
+      "Bash(python app.py)",
+      "Bash(npm run *)",
+      "Bash(python add_test_schedules.py)",
+      "Bash(npm install *)",
+      "Bash(python scripts/search.py \"healthcare community wellness service calming trustworthy\" --design-system -p \"Community Health System\" --persist)",
+      "Bash(cd /c/Users/DewSmoke/.claude/skills/ui-ux-pro-max && python scripts/search.py \"healthcare community wellness service calming trustworthy\" --design-system -p \"Community Health System\" --persist)"
+    ]
+  }
+}
